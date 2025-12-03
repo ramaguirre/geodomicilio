@@ -1,0 +1,15 @@
+# Dependencias principales
+pandas>=2.0.0
+requests>=2.31.0
+geopy>=2.4.0
+googlemaps>=4.10.0
+
+# Para notebooks
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Manejo de variables de entorno
+python-dotenv>=1.0.0
+
+# Opcional: Para visualización
+folium>=0.15.0

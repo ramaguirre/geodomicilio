@@ -1,0 +1,11 @@
+﻿nombre_negocio,ciudad,pais,tipo_negocio,direccion_completa,latitud,longitud,estado_geocodificacion,mensaje_error
+Costanera Center,Santiago,Chile,Centro Comercial,"Costanera Center, Providencia, Provincia de Santiago, Región Metropolitana de Santiago, 7510605, Chile",-33.4180194,-70.6067695,exitoso,
+Mall Plaza Vespucio,Santiago,Chile,Centro Comercial,"Mall Plaza Vespucio, Villa Perú, La Florida, Santiago, Provincia de Santiago, Región Metropolitana de Santiago, 8320000, Chile",-33.5176484,-70.5981315,exitoso,
+Parque Arauco,Santiago,Chile,Centro Comercial,"Parque Arauco, 5413, Avenida Presidente Kennedy, Barrio Parque Araucano, Las Condes, Santiago, Provincia de Santiago, Región Metropolitana de Santiago, 8320000, Chile",-33.4023215,-70.5775561,exitoso,
+Alto Las Condes,Santiago,Chile,Centro Comercial,"París, 9001, Avenida Presidente Kennedy Lateral, Las Condes, Provincia de Santiago, Región Metropolitana de Santiago, 7650191, Chile",-33.3894465,-70.5456005,exitoso,
+Mall Sport,Santiago,Chile,Centro Comercial,"Mall Sport, 13451, Avenida Las Condes, Los Frailes, Las Condes, Provincia de Santiago, Región Metropolitana de Santiago, 7710414, Chile",-33.3705832,-70.5066574,exitoso,
+Portal La Dehesa,Santiago,Chile,Centro Comercial,"Mall Portal La Dehesa, 1445, Avenida La Dehesa, La Dehesa, Lo Barnechea, Provincia de Santiago, Región Metropolitana de Santiago, 7690286, Chile",-33.357887,-70.5156055,exitoso,
+Falabella Puente Alto,Santiago,Chile,Tienda Retail,"Falabella, 1477, Avenida Concha y Toro, Barrio Italia, Puente Alto, Provincia de Cordillera, Región Metropolitana de Santiago, 8150000, Chile",-33.5972739,-70.5766436,exitoso,
+Jumbo Kennedy,Santiago,Chile,Supermercado,"Jumbo, 9001, Avenida Presidente Kennedy Lateral, Las Condes, Provincia de Santiago, Región Metropolitana de Santiago, 7650191, Chile",-33.3917576,-70.5461228,exitoso,
+Lider Express Providencia,Santiago,Chile,Supermercado,"Lider Express, 2875, Las Camelias, Barrio Las Lilas, Providencia, Provincia de Santiago, Región Metropolitana de Santiago, 7500000, Chile",-33.4228302,-70.5966236,exitoso,
+Universidad de Chile Campus Beauchef,Santiago,Chile,Universidad,,,,fallido,No se encontraron resultados
